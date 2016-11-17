@@ -1,0 +1,1 @@
+http://www.sssit.org/core-java-syllabus
