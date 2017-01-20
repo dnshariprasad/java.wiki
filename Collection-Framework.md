@@ -2,11 +2,11 @@
 
 **Methods**
 
-Iterator<T> iterator();
+* Iterator<T> iterator();
 
-forEach
+* forEach
 
-spliterator
+* spliterator
 
 ### Collection (I)- 
 
