@@ -12,27 +12,27 @@
 
 **Methods**
 
-int size();
+* int size();
 
-boolean remove(Object o);
+* boolean add(E e);
 
-boolean removeAll(Collection<?> c);
+* boolean addAll(Collection<? extends E> c);
 
-void clear();
+* boolean isEmpty();
 
-boolean isEmpty();
+* boolean contains(Object o);
 
-boolean add(E e);
+* boolean containsAll(Collection<?> c);
 
-boolean addAll(Collection<? extends E> c);
+* void clear();
 
-boolean contains(Object o);
+* boolean remove(Object o);
 
-boolean containsAll(Collection<?> c);
+* boolean removeAll(Collection<?> c);
 
-Object[] toArray();
+* Object[] toArray();
 
-<T> T[] toArray(T[] a);
+* <T> T[] toArray(T[] a);
   
 
 
