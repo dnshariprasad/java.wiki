@@ -1,4 +1,4 @@
-### # Iterable - 
+### Iterable (I)- 
 
 **Methods**
 
@@ -8,7 +8,7 @@ forEach
 
 spliterator
 
-### Collection - 
+### Collection (I)- 
 
 **Methods**
 
