@@ -1,5 +1,4 @@
-|                 | List | Set |
-| -------------   |------| --- |
+|                 | List | Set | SortedSet |
 | Duplicates      | YES  | NO  |
 | Insertion Order | YES  | NO  |
 
