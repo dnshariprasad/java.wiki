@@ -1,6 +1,7 @@
 |                 | List | Set | SortedSet |
-| Duplicates      | YES  | NO  |
-| Insertion Order | YES  | NO  |
+| -------------   |:----:| - -:|:---------:|
+| Duplicates      | YES  | NO  | NO        |
+| Insertion Order | YES  | NO  | YES       |
 
 ### Iterable (I)- 
 
