@@ -1,7 +1,7 @@
-|               | List           | Set  |
-| ------------- |:-------------:| -----:|
-| Duplicates      | YES | NO |
-| Insertion Order      | YES      |   NO |
+|                 | List | Set |
+| -------------   |------| --- |
+| Duplicates      | YES  | NO  |
+| Insertion Order | YES  | NO  |
 
 ### Iterable (I)- 
 
