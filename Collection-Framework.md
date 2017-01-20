@@ -1,5 +1,7 @@
 ### # Iterable - 
-*Methods :
+
+**Methods**
+
 Iterator<T> iterator();
 
 forEach
@@ -7,7 +9,8 @@ forEach
 spliterator
 
 ### Collection - 
-*Methods : 
+
+**Methods**
 
 int size();
 
