@@ -36,25 +36,25 @@
   
 
 ### List (I)- 
-1. List <- Collection 
-2. Duplicates are allowed.
-3. Insertion order preserved.
+1. Collection <- List  
+2. Duplicates - Yes
+3. Insertion Order - Yes
 
 Implementation classes : ArrayList, LinkedList, Vector (1.0) <- Stack (1.0) 
 
 ### Set (I)- 
 
-1. Set <- Collection
-2. Duplicates are not allowed.
-3. Insertion order not preserved. 
+1. Collection <- Set 
+2. Duplicates - No
+3. Insertion Order - No
 
 Implementation classes : Set <- HashSet <- LinkedHashSet
 
 ### SortedSet (I)- 
 
-1. SortedSet <- Set
-2. Duplicates are not allowed.
-3. Insertion order preserved. 
+1. Set <- SortedSet 
+2. Duplicates - No
+3. Insertion Order - Preserved
 
 ### NavigableSet (I)- 
 
