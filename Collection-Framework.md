@@ -1,6 +1,6 @@
 ### Iterable (I)- 
 
-**Methods : **
+**Methods :**
 
 * Iterator<T> iterator();
 
@@ -10,7 +10,7 @@
 
 ### Collection (I)- 
 
-**Methods : **
+**Methods :**
 
 * int size();
 
