@@ -7,17 +7,23 @@
 
 ####Multiprocessing
 Processor - Single 
-User - Multiple     
+
+User - Multiple  
+   
 Tasks - Multiple
 
 ####Multitasking
 Processor - Single 
+
 User - Single     
+
 Tasks - Multiple
 
 #####Multithreading
 Processor - Single 
+
 User - Single     
+
 Threads - Multiple
 
 #####Thread
