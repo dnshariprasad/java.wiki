@@ -63,6 +63,5 @@ t.start(); // start thread
 
 * [Life cycle of a Thread](https://github.com/dnshariprasad/java/wiki/Life-cycle-of-a-Thread)
 
----
 ####References : 
 * [YouTube - Java9s](https://www.youtube.com/watch?v=O_Ojfq-OIpM)
