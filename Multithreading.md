@@ -1,3 +1,6 @@
+#####Process
+* A process can have multiple threads in it.
+
 #####Thread
 * A thread of execution.
 * At least one single thread should be there to run an application.
@@ -48,10 +51,12 @@ t.start(); // start thread
 
 ```
 
+* Constructors offered by Thread
+> Runnable target - Object in with run() implementation exist.
+> String threadName - name that can be given to a thread.
+> ThreadGroup group - A group into which the current thread should be part of.
 
-#####Process
-* A process can have multiple threads in it.
-
+constructors with all combinations of these three allowed along with empty constrictor.
 
 ---
 
