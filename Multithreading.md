@@ -52,7 +52,7 @@ t.start(); // start thread
 ```
 
 * Constructors offered by Thread
- -Runnable target - Object in with run() implementation exist.
+ - Runnable target - Object in with run() implementation exist.
  - String threadName - name that can be given to a thread.
  - ThreadGroup group - A group into which the current thread should be part of.
 
