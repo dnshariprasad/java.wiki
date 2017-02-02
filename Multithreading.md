@@ -4,12 +4,49 @@
 * There will be a JVM Thread Scheduler to schedule Threads and it negotiate with operating system scheduler to run threads. i.e, it is two lever process.
 * Nothing can be guaranteed about threads execution.
 
-* Create Thread  : 
-Thread t new Thread();
-t.start();
+* create thread object Thread t new Thread();
 
-** Thread starts execution from run() method. 
+* to start thread t.start();
 
+* Thread starts execution from run() method and it will have it own stack. 
+
+* But if we start() Thread class object nothing will happen because nothing in run().
+
+* We have to ways to create thread.
+ 1. extend Tread
+ 2. implements Runnable
+
+* "implements Runnable" is better than "extend Tread".
+````
+
+class Downloader extends Thread{
+public void run(){
+....
+....
+}
+
+Downloader d=new Downloader(); //create thread object
+d.start(); // start thread
+
+```
+1. Generally we inheritance to produce a subclass which is more advanced or better equipped or latest code than super class.
+2. In this case are we really doing anything better than a Thread class ? - not really, we are just overriding run().
+3. So to just override run() we don't need to inherit the entire Thread class so it is bad practice.
+4. So Java API gives a Runnable interface but "implements Runnable" doesn't make your class as thread.
+
+````
+
+class Downloader implements Runnable{
+public void run(){
+....
+....
+}
+
+Downloader d=new Downloader(); //create thread object
+Thread t=new Thread(d); // link runnable target to thread 
+t.start(); // start thread
+
+```
 
 
 #####Process
