@@ -1,7 +1,27 @@
+####Glance
+
+>> Thread is a light weight processes.
+
 #####Process
 * A process can have multiple threads in it.
 
+####Multiprocessing
+Processor - Single 
+User - Multiple     
+Tasks - Multiple
+
+####Multitasking
+Processor - Single 
+User - Single     
+Tasks - Multiple
+
+#####Multithreading
+Processor - Single 
+User - Single     
+Threads - Multiple
+
 #####Thread
+* Thread is a light weight processes.
 * A thread of execution.
 * At least one single thread should be there to run an application.
 * There will be a JVM Thread Scheduler to schedule Threads and it negotiate with operating system scheduler to run threads. i.e, it is two lever process.
