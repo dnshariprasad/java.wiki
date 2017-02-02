@@ -56,7 +56,7 @@ t.start(); // start thread
  - String threadName - name that can be given to a thread.
  - ThreadGroup group - A group into which the current thread should be part of.
 
-constructors with all combinations of these three allowed along with empty constrictor.
+   constructors with all combinations of these three allowed along with empty constrictor.
 
 ---
 
