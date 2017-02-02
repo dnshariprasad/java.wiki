@@ -45,6 +45,17 @@ t.sleep(long l)
 ####join()
 The join() method indicates that the currently running thread should run after the thread (on which join is invoked) completes. **Guaranteed**
 
+####Deprecated Methods
+
+* stop() 
+* suspend() 
+* resume() 
+* destroy() 
+
+instead..
+
+* sleep() 
+* interrupt() - used to interrupt a thread which is in sleep state.
 
 
 
