@@ -1,7 +1,3 @@
-####Glance
-
-> Thread is a light weight processes.
-
 #####Process
 * A process can have multiple threads in it.
 
