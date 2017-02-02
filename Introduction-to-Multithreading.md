@@ -1,4 +1,4 @@
-#####Process
+####Process
 * A process can have multiple threads in it.
 
 ####Multiprocessing
@@ -15,14 +15,14 @@ User - Single
 
 Tasks - Multiple
 
-#####Multithreading
+####Multithreading
 Processor - Single 
 
 User - Single     
 
 Threads - Multiple
 
-#####Thread
+####Thread
 * Thread is a light weight processes.
 * A thread of execution.
 * At least one single thread should be there to run an application.
