@@ -29,4 +29,23 @@ t.sleep(long l)
 * Can throw InterruptedException.
 * Cannot guarantee that a thread goes to sleep for specific time.
 * Once the sleep state complete, the thread can move to the Runnable or Running state.
+
+####Thread - Priorities
+* All the threads created in java carry normal priority unless specified.
+* Priority can be specified from 1 to 10.
+* Thread with highest priority will be given preference in execution. But no guarantee.
+* Thread Scheduler decides on which threads have to be given chance.
+* t,setPriority() can be used to set set priorities on a thread object.
+* Thread.MIN_PRIORITY, Thread.NORM-PRIORITY, Thread.MAX-PRIORITY can be used in with t,setPriority().
+
+####yield()
+
+* yield() method tells the currently running thread to give chance to other threads with eaual priority in the thread pool.
+
+####join()
+The join() method indicates that the currently running thread should run after the thread (on which join is invoked) completes. **Guaranteed**
+
+
+
+
  
