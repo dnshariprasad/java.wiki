@@ -17,4 +17,4 @@
 ### Serialization
 ### Event Handling
 ### Collection
-### Generics
+### [Generics](https://github.com/dnshariprasad/java/wiki/Generics)
