@@ -1,10 +1,10 @@
-* getClass() - The Class class gives us more information about the object
+* getClass() - The Class class gives us more information about the object.
 * hashCode() - returns the hashcode number for this object.
 * toString() - returns the string representation of this object.
 
 * equals() - Gives generic way to compare objects
 
-* clone() - Return a new object that are exactly the same as the current object
+* clone() - Return a new object that are exactly the same as the current object.
 
 * notify() - Wakes up a single thread that is waiting on this object's monitor.
 * notifyAll() - Wakes up all threads that are waiting on this object's monitor.
