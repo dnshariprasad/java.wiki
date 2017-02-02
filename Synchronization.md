@@ -7,3 +7,4 @@
 * Every class has a lock. Only one lock per loaded class file.(for static methods)
 * Synchronize can only be applied for methods and blocks but not to classes and fields.
 * One Synchronize can run at any one point of time.
+* Unnecessary code synchronization will effect the application performance. One should be really thoughtful.
