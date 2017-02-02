@@ -1,5 +1,5 @@
 ####Process
-* A process can have multiple threads in it.
+A process can have multiple threads in it.
 
 ####Multiprocessing
 Processor - Single 
