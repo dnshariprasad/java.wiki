@@ -12,7 +12,7 @@
 ### String Handling
 ### Exception Handling
 ### [Multithreading](https://github.com/dnshariprasad/java/wiki/Multithreading)
-### Synchronization
+### [Synchronization](https://github.com/dnshariprasad/java/wiki/Synchronization)
 ### Input and output
 ### Serialization
 ### Event Handling
