@@ -11,7 +11,7 @@
 
 ### String Handling
 ### Exception Handling
-### [Multithreading](https://github.com/dnshariprasad/java/wiki/Introduction-to-Multithreading)
+### [Multithreading](https://github.com/dnshariprasad/java/wiki/Life-cycle-of-a-Thread-and-Methods)
 ### [Synchronization](https://github.com/dnshariprasad/java/wiki/Synchronization)
 ### Input and output
 ### Serialization
