@@ -115,8 +115,8 @@ to overcome this go for Externalization.
 * Performance is good in Externalization and low in Serialization.
 * To provide Externalizable ability to a class **implement Externalizable**. 
 * There is no methods in Serializable it is marker interface but Externalizable have two methods.
- 1. writeExternal()
- 2. readExternal()
+ 1. writeExternal() // at the time serialization
+ 2. readExternal() // at the time of deserialization
 * Externalizable is child interface of Serializable.
 
 ####Serial Version UID -
