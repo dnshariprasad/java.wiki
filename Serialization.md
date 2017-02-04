@@ -27,7 +27,7 @@ ObjectInputStreen ois=new ObjectInputStreen(fis);
 MyClass o=(MyClass)ois.readObject();
 ```
 
-* **Is it possible to store multiple objects into same file?** - Yes,  **Then how to Deserialization? ** -But the rule is insertion and extraction order should be same. 
+* **Is it possible to store multiple objects into same file?** - Yes,  **Then how to Deserialization?** -But the rule is insertion and extraction order should be same. 
 
 ```
 A o1=new A();
