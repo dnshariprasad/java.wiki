@@ -78,6 +78,8 @@ this.pwd=ois.readObjct().subString(3);//decryption
 ```
 
 ####Serialization with respect to inheritance -
+* Case 1 - Parent implements Serializable Not child.
+* Case 2 - Child implements Serializable Not Parent.
 
 ####Externalization -
 
