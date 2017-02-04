@@ -56,6 +56,7 @@ B b=new B();
 }
 ```
 ####Customized Serialization -
+* Because of transient data not prevented so to overcome this go for Customized Serialization.
 * if you want to do anything before execution do in writeObject(); 
 private void writeObject() throws Exception - Expects before Serialization
 * if you want to do anything after execution do in readObject(); 
