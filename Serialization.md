@@ -101,9 +101,11 @@ int j=20;
 * To serialize child class object parent class need not be Serializable.
 * At the time of sterilization JVM checks is there any variable inherited from non serializable object and JVM ignores original values of it and saves default value and JVM executes instance ctrl flow and shares its instant values to the current object.
 * instance ctrl flow - 
- 1. Identification of instance members
- 2. execution of instance variable assignment and instance blocks
+ 1. Identification of instance members.
+ 2. execution of instance variable assignment and instance blocks.
  3. execution of constructor.
+ 4. JVM is responsible for execution of instance ctrl flow. every not serializable should contain constroctor otherwise it gives InvalidClassException.
+Ref - https://www.youtube.com/watch?v=0WFRFEfq6nE&list=PLd3UqWTnYXOl0LRB42B9uTIT3NEDhjhF2&index=11
 
 ####Externalization -
 
