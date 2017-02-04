@@ -43,7 +43,18 @@ b o2=(MyClass)ois.readObject();
 ```
 * If there no clue regarding order of insertion go with if(o instanceOf A) 
 
-####Object Graph -
+* **Object Graph** - When ever we are serializing aa object it automatically serialize all objects which are reachable from it but every which is part of that object graph should implements Serializable. 
+```
+class A implements Serializable{
+B b=new B();
+}
+classB implements Serializable{
+C c=new C();
+}
+class C implements Serializable{
+int a=10;
+}
+```
 
 ####Customized Serialization -
 
