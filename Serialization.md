@@ -79,6 +79,16 @@ this.pwd=ois.readObjct().subString(3);//decryption
 
 ####Serialization with respect to inheritance -
 * Case 1 - Parent implements Serializable Not child.
+```
+class A implements Serializable{
+int i=10;
+}
+class B extends B{
+int j=20l
+}
+```
+* i and j both participate in Serialization because if parent Serializable its all Childs are Serializable.
+
 * Case 2 - Child implements Serializable Not Parent.
 
 ####Externalization -
