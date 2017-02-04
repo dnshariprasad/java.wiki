@@ -1,4 +1,4 @@
-####Serialization -
+####Serialization -  in 1.1v of java
 * The process of saving state of object to file. 
 * The process of converting from original form to file/transport supported form.
 ```
@@ -105,9 +105,20 @@ int j=20;
  2. execution of instance variable assignment and instance blocks.
  3. execution of constructor.
  4. JVM is responsible for execution of instance ctrl flow. every not serializable should contain constroctor otherwise it gives InvalidClassException.
-Ref - https://www.youtube.com/watch?v=0WFRFEfq6nE&list=PLd3UqWTnYXOl0LRB42B9uTIT3NEDhjhF2&index=11
+Ref - [By Durga](https://www.youtube.com/watch?v=0WFRFEfq6nE&list=PLd3UqWTnYXOl0LRB42B9uTIT3NEDhjhF2&index=11)
 
-####Externalization -
+####Externalization - in 1.1v of java
+* It is not possible to serialize part of object even there may be transient but default value going to store.
+to overcome this go for Externalization.
+* Problem of Serialization over Serialization it causes performance issue.
+* in Externalization everything is taken care by JVM but in case of Externalization everything taken care by programmer.
+* Performance is good in Externalization and low in Serialization.
+* To provide Externalizable ability to a class **implement Externalizable**. 
+* There is no methods in Serializable it is marker interface but Externalizable have two methods.
+ 1. writeExternal()
+ 2. readExternal()
+* Externalizable is child interface of Serializable.
 
 ####Serial Version UID -
+
 
