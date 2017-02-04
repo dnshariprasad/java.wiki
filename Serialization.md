@@ -56,6 +56,25 @@ B b=new B();
 }
 ```
 ####Customized Serialization -
+* if you want to do anything before execution do in writeObject(); 
+private void writeObject() throws Exception - Expects before Serialization
+* if you want to do anything after execution do in readObject(); 
+private void readObject() throws Exception - Expects before Deserialization
+* For example we can use this for encryption password before  Serialization
+```
+class Account implements Serialization{
+String userName="hari";
+transient String pwd="123";
+private void writeObject(ObjectOutputStreem oos) throws Exception{
+oos.defaultWripteObject(); //for default Serialization
+oos.wripteObject(123+pwd);//encryption
+}
+private void readObject(ObjectInputStreem ois) throws Exception{
+ois.defaultObjectRead(); //for default deserialization
+this.pwd=ois.readObjct().subString(3);//decryption
+}
+}
+```
 
 ####Serialization with respect to inheritance -
 
