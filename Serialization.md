@@ -10,9 +10,7 @@ oos.writeObject(o);//Writes binary data to file
 * To mark a class a serializable **implement Serializable** to that class otherwise gives **NotSerializableException** if MyClass not subclass of Serializable  //if 
 * Serializable present i java.io package.
 * Serializable is interface with no methods that is called as **Marker Interface**.
-
-#### transient
-* transient is a modifier applicable for only variables.
+* **transient** is a modifier applicable for only variables.
 * Used to stop any variable from Serialization.
 * JVM ignores original value of transient variable and saves default value.
 * **static transient** - static variables are class level variable so they are not going to participate in Serialization by default so NO USE. 
