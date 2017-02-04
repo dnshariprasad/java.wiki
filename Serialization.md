@@ -5,7 +5,7 @@
 MyClass o=new MyClass();
 FileOutputStreen fos=new FileOutputStreen("a.text"); 
 ObjectOutputStreen oos=new ObjectOutputStreen(fos); //object to binary data
-oos.writeObject();//Writes binary data to file
+oos.writeObject(o);//Writes binary data to file
 ```
 * To mark a class a serializable **implement Serializable** to that class otherwise gives **NotSerializableException** if MyClass not subclass of Serializable  //if 
 * Serializable present i java.io package.
@@ -26,6 +26,25 @@ FileInputStreen fis=new FileInputStreen("a.text");
 ObjectInputStreen ois=new ObjectInputStreen(fis);
 MyClass o=(MyClass)ois.readObject();
 ```
+
+* **Is it possible to store multiple objects into same file?** - Yes,  **Then how to Deserialization? ** -But the rule is insertion and extraction order should be same. 
+
+```
+A o1=new A();
+B o2=new B();
+FileOutputStreen fos=new FileOutputStreen("a.text"); 
+ObjectOutputStreen oos=new ObjectOutputStreen(fos); 
+oos.writeObject(o1);
+oos.writeObject(o2);
+
+FileInputStreen fis=new FileInputStreen("a.text"); 
+ObjectInputStreen ois=new ObjectInputStreen(fis);
+A o1=(MyClass)ois.readObject();
+b o2=(MyClass)ois.readObject();
+
+```
+* If there no clue regarding order of insertion go with if(o instanceOf A) 
+
 ####Object Graph -
 
 ####Customized Serialization -
