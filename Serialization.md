@@ -84,13 +84,26 @@ class A implements Serializable{
 int i=10;
 }
 class B extends B{
-int j=20l
+int j=20;
 }
 ```
-* i and j both participate in Serialization because if parent Serializable its all Childs are Serializable.
+* A is Serializable so B also Serializable so i and j both participate in Serialization because if parent Serializable its all Childs are Serializable.
 
 * Case 2 - Child implements Serializable Not Parent.
-
+```
+class A{
+int i=10;
+}
+class B extends B implements Serializable{
+int j=20;
+}
+```
+* To serialize child class object parent class need not be Serializable.
+* At the time of sterilization JVM checks is there any variable inherited from non serializable object and JVM ignores original values of it and saves default value and JVM executes instance ctrl flow and shares its instant values to the current object.
+* instance ctrl flow - 
+1. Identification of instance members
+2. execution of instance variable assignment and instance blocks
+3. execution of constructor.
 ####Externalization -
 
 ####Serial Version UID -
