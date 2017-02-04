@@ -17,6 +17,7 @@ oos.writeObject();//Writes binary data to file
 * JVM ignores original value of transient variable and saves default value.
 * **static transient** - static variables are class level variable so they are not going to participate in Serialization by default so NO USE. 
 * **final transient** -  if final variable is transient it participate in by value because they replaced by valued at compile time only so NO USE. 
+
 ####Deserialization -
 * Reading state of an object file a file.
 * The process of converting from file/transport supported form to original form.
